@@ -27,4 +27,4 @@ Our goal: native Windows and Linux apps and games, privacy, security, speed and 
 
 <p align="center"><b><a href="https://novaos-desktop.vercel.app">novaos-desktop.vercel.app</a></b></p>
 
-<p align="center"><sub>Nova OS is proprietary software. © 2026 Nova Killers™. All rights reserved.</sub></p>
+<p align="center"><sub>Nova OS is open-source software under the NPRG License 1.0. © 2026 Nova Killers™.</sub></p>
